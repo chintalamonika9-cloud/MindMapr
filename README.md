@@ -146,17 +146,6 @@ Through this project, we gained practical experience in:
 
 ---
 
-## 👥 Project Contributors
-
-- Chintala Naga Monika
-- Chinninti Aswa
-- Sama Sanjana
-- Donthu Sathvik Krishna
-
-**Department:** Computer Science and Engineering  
-**Institution:** Narsimha Reddy Engineering College
-
----
 
 ## 📖 References
 
